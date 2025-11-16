@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Dein Deutsch-Lernpartner",
+  "description": "An AI-powered app to practice German conversation, learn grammar, build vocabulary, and complete exercises. Your personal partner for mastering the German language.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
